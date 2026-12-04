@@ -1116,7 +1116,8 @@ impl UblkCtrlInner {
         | sys::UBLK_F_UPDATE_SIZE
         | sys::UBLK_F_AUTO_BUF_REG
         | sys::UBLK_F_QUIESCE
-        | sys::UBLK_F_BATCH_IO) as u64;
+        | sys::UBLK_F_BATCH_IO
+        | sys::UBLK_F_NO_AUTO_PART_SCAN) as u64;
 
     /// Create device info structure from parameters
     fn create_device_info(
